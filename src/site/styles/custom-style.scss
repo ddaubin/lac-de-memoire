@@ -26,8 +26,11 @@ body {
   background-repeat: repeat !important;
   background-size: 500px auto !important;
   color: #221e1a !important;
-}
-
+   main.content, .cm-s-obsidian {
+    background-color: transparent !important;
+    color: #221e1a !important;
+  }
+  } 
 
 
 /* =================================================
