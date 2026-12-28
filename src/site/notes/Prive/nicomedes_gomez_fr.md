@@ -98,16 +98,18 @@ Palacio Molina, Carthagène. 2019
 
 « La création de chacune de mes œuvres ésotériques me pose un problème très complexe. D'abord, je reçois l'inspiration, puis vient une période d'étude. Lors de sa réalisation, je dois respecter principalement le contenu de l'œuvre, et ensuite la nécessité chromatique et de composition. Elles sont un message qui s'adresse aussi bien à l'initié qu'au profane.
 
+
 L'initié comprend et ressent l'œuvre, lisant son contenu et ses formes comme s'il s'agissait d'un livre ; il y trouve la fréquence des vibrations cosmiques et symboliques de la couleur, vérifie l'application et la signification des symboles ainsi que la composition personnelle de l'œuvre d'art sacré.
+
 
 Pour le profane, il faut lui présenter un travail harmonieux, équilibré et artistique, qui lui fasse ressentir le message /.../. Une visite à l'exposition d'œuvres ésotériques peut lui apporter une bonne analyse et compréhension de sa propre religion et peut-être un plus grand respect pour ses semblables, adeptes d'autres religions /.../. Les symboles ont un langage universel. »
 
 Nicomedes Gómez (1)
 [[Prive/nicomedes_gomez_fr#TABLE DES MATIÈRES\|Retour]]
 8
-![Image|right|300](/img/user/Prive/images/Pages_de_31888.webp)
-## UN CARTHAGINOIS PASSIONNÉ ET PASSIONNANT
 
+## UN CARTHAGINOIS PASSIONNÉ ET PASSIONNANT
+![Image|right|300](/img/user/Prive/images/Pages_de_31888.webp)
 Nicomedes Gómez est, sans aucun doute, l'un des meilleurs peintres de notre terre. À Carthagène, nous avons la chance de compter des personnages historiques de grande envergure dans le domaine culturel, cet excellent artiste étant l'un des plus importants.
 
 Bien que sa vie professionnelle et l'exil l'aient obligé à vivre à Madrid et en France, il n'a jamais perdu son lien avec notre commune.
