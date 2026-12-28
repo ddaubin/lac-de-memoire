@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/lac-de-memoire-rudand-2025/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/lac-de-memoire-rudand-2025/","hide":true,"tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
 
