@@ -66,6 +66,22 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
       {% for imp in dynamics.notes.afterContent %}
         {% include imp %}
       {% endfor %}
+<script src="https://giscus.app/client.js"
+        data-repo="ddaubin/le_jardin"
+        data-repo-id="R_kgDOWM3wJw"
+        data-category="Ideas"
+        data-category-id="DIC_kwDOWM3wJ84DNR-R"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="dark_dimmed"
+        data-lang="fr"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+</script>
     </main>
 
     {% if settings.dgShowBacklinks === true or settings.dgShowLocalGraph === true or settings.dgShowToc === true or dynamics.sidebar.top.length > 0 or dynamics.sidebar.bottom.length > 0 or plugins.slots["sidebar.top"] or plugins.slots["sidebar.bottom"] %}
@@ -88,5 +104,69 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
     {% endif %}
     {% include "components/basesScript.njk" %}
     {% include "components/excalidrawScript.njk" %}
+<script>
+  window.addEventListener("load", () => {
+    setTimeout(() => {
+      // Cherche le conteneur de la colonne gauche qui possède une barre de défilement
+      const leftPanel = document.querySelector('.filetree-sidebar, nav.filetree-sidebar, aside');
+      const scrollable = leftPanel && leftPanel.scrollHeight > leftPanel.clientHeight 
+        ? leftPanel 
+        : Array.from(document.querySelectorAll('nav, aside, div')).find(el => 
+            el.getBoundingClientRect().left < 100 && 
+            el.getBoundingClientRect().width > 150 && 
+            el.getBoundingClientRect().width < 450 && 
+            el.scrollHeight > el.clientHeight
+          );
+
+      if (scrollable) {
+        const saved = sessionStorage.getItem('dg_left_scroll');
+        if (saved) scrollable.scrollTop = parseInt(saved, 10);
+
+        scrollable.addEventListener('scroll', () => {
+          sessionStorage.setItem('dg_left_scroll', scrollable.scrollTop);
+        }, { passive: true });
+      }
+    }, 40);
+  });
+</script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll('iframe[src*="gview"]').forEach(iframe => {
+      try {
+        const urlObj = new URL(iframe.src);
+        const pdfUrl = urlObj.searchParams.get('url');
+        if (pdfUrl) {
+          const cleanUrl = decodeURIComponent(pdfUrl);
+          iframe.src = cleanUrl;
+
+          // Conteneur discret aligné à droite
+          const btnContainer = document.createElement('div');
+          btnContainer.style.cssText = 'margin: 6px 0; text-align: right;';
+
+          // Lien stylisé en bouton fin et sobre
+          const openBtn = document.createElement('a');
+          openBtn.href = cleanUrl;
+          openBtn.target = '_blank';
+          openBtn.rel = 'noopener noreferrer';
+          openBtn.textContent = '↗ Ouvrir dans un nouvel onglet';
+          openBtn.style.cssText = 'display: inline-block; padding: 3px 10px; background-color: transparent; color: #d4af37; border: 1px solid rgba(212, 175, 55, 0.45); border-radius: 4px; font-size: 0.8em; text-decoration: none; transition: all 0.2s;';
+
+          openBtn.onmouseover = () => {
+            openBtn.style.backgroundColor = 'rgba(212, 175, 55, 0.15)';
+            openBtn.style.borderColor = '#d4af37';
+          };
+          openBtn.onmouseout = () => {
+            openBtn.style.backgroundColor = 'transparent';
+            openBtn.style.borderColor = 'rgba(212, 175, 55, 0.45)';
+          };
+
+          btnContainer.appendChild(openBtn);
+          iframe.parentNode.insertBefore(btnContainer, iframe);
+        }
+      } catch (e) {}
+    });
+  });
+</script>
+
   </body>
 </html>
