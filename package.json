@@ -12,7 +12,6 @@
         "build:sass": "sass src/site/styles:dist/styles --style compressed",
         "get-theme": "node src/site/get-theme.js",
         "build": "npm-run-all get-theme --parallel build:* && staticrypt dist/prive/* -r -d dist/prive --short --template-title \"Page protégée\" --template-instructions \"Veuillez entrer le mot de passe pour accéder à cette page.\" --template-button \"OUVRIR LA PAGE\" && staticrypt dist/deuxieme-dossier/* -r -d dist/deuxieme-dossier --short --template-title \"Page protégée\" --template-instructions \"Veuillez entrer le mot de passe pour accéder à cette page.\" --template-button \"OUVRIR LA PAGE\"",
-        "build": "npm-run-all get-theme --parallel build:*",
         "test": "vitest run --exclude \"src/plugins/!(dg-*)/**\""
     },
     "keywords": [],
