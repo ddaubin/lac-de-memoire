@@ -5,7 +5,7 @@
 
 
 ## NOTE DE PB — GENÈSE DU « SANCTUM CÉLESTE » ET SOUVENIRS DE PAU (1968–1970)
-
+[[Prive/nicomedes_gomez_fr#TABLE DES MATIÈRES\|Sommaire]]
 Ce catalogue d'exposition, consacré à la collection picturale ésotérique de Nicomedes Gómez conservée par la Mairie de Carthagène, revêt pour moi une résonance toute particulière.
 
 Près de soixante ans après nos rencontres, redécouvrir ces œuvres et leurs commentaires ravive le souvenir d'une époque fondatrice. Peu après 1968, alors que j'étais étudiant à Pau et âgé de vingt ans, j'ai eu le privilège de croiser le chemin de Nicomedes Gómez par l'intermédiaire de l'Ancien et Mystique Ordre de la Rose-Croix (AMORC). Durant deux années, jusqu'à mon départ pour Toulouse qui a fini par nous éloigner, j'ai partagé son intimité artistique et spirituelle dans sa maison paloise et place Albert 1er.
