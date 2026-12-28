@@ -105,7 +105,7 @@ Pour le profane, il faut lui présenter un travail harmonieux, équilibré et ar
 Nicomedes Gómez (1)
 [[Prive/nicomedes_gomez_fr#TABLE DES MATIÈRES\|Retour]]
 8
-
+![Image|right|300](/img/user/Prive/images/Pages_de_31888.webp)
 ## UN CARTHAGINOIS PASSIONNÉ ET PASSIONNANT
 
 Nicomedes Gómez est, sans aucun doute, l'un des meilleurs peintres de notre terre. À Carthagène, nous avons la chance de compter des personnages historiques de grande envergure dans le domaine culturel, cet excellent artiste étant l'un des plus importants.
@@ -114,9 +114,7 @@ Bien que sa vie professionnelle et l'exil l'aient obligé à vivre à Madrid et 
 
 Sa passion et son amour pour notre terre sont indéniables, et cela s'est reflété dans ses œuvres, consacrant beaucoup d'entre elles à sa chère Semaine Sainte carthaginoise ou à de grands personnages de notre histoire, comme mon admiré Enrique Escudero, dont le portrait, réalisé bien sûr par ce peintre génial, occupe un lugar privilégié au bureau du Maire de la Mairie de Carthagène.
 
-Mais on ne se souvient pas seulement de Nicomedes Gómez pour sa collection artistique, mais aussi pour son caractère altruiste, car il était toujours soucieux d'aider les autres. C'est ce trait que de nombreux historiens et critiques soulignent et qui nous rend encore plus honorés qu'il fasse partie de
-
-notre histoire.
+Mais on ne se souvient pas seulement de Nicomedes Gómez pour sa collection artistique, mais aussi pour son caractère altruiste, car il était toujours soucieux d'aider les autres. C'est ce trait que de nombreux historiens et critiques soulignent et qui nous rend encore plus honorés qu'il fasse partie de notre histoire.
 
 Nicomedes était un homme profond, qui se souciait particulièrement des détails les plus humains, et c'est probablement ce qui faisait de lui une si bonne personne. Il traduisait cette part de sa personnalité de manière incroyable dans ses œuvres, pour ensuite la partager avec le reste du monde.
 
@@ -125,6 +123,8 @@ C'est pourquoi nous, Carthaginois et Carthaginoises, devons nous sentir plus que
 Il est très important que ce lien entre son héritage, sa personne et notre commune reste vivant et solide dans le temps ; c'est pourquoi je me réjouis énormément de pouvoir promouvoir depuis la Mairie des expositions et des ouvrages comme celui que vous avez aujourd'hui entre les mains, dont l'objectif n'est autre que de continuer à honorer la mémoire d'un grand peintre et, par-dessus tout, d'un grand homme.
 [[Prive/nicomedes_gomez_fr#TABLE DES MATIÈRES\|Retour]]
 10
+
+![Image|right|300](/img/user/Prive/images/Pages_de_31888-2.webp)
 
 ## LE SENTIER DE L'ÉTERNEL RETOUR (UNE VISION DE NICOMEDES GÓMEZ)
 
@@ -225,6 +225,7 @@ Luis Artés (2001-2019) Commissaire de l'Exposition Licencié en Histoire de l'A
 
 0
 
+![Image|right|300](/img/user/Prive/images/Pages_de_31888-3.webp)
 ## NICOMEDES GÓMEZ, UNE PERSONALITÉ POLYÉDRIQUE
 
 La figure de Nicomedes Gómez ne peut être abordée dans aucune étude sans tenir compte des différentes facettes que présentait sa personnalité. Car le dessinateur carthaginois fut non seulement un enfant de son époque, et à ce titre il lui fut donné de vivre divers événements d'une portée tant historique que personnelle, mais il accumula aussi en su persona une série d'aspects qui étaient parfois complémentaires, mais qui, à d'autres occasions, pouvaient aller jusqu'à être contradictoires. Né en 1903, il lui fallut vivre la crise économique du premier tiers du XXe siècle, la Dictature de Primo de Rivera, l'avènement de la IIe République Espagnole, la Guerre Civile provoquée par le soulèvement militaire contra celle-ci, l'exil pour être resté fidèle à ses serments et convictions, et les premières années de la Transition Démocratique.
@@ -256,6 +257,7 @@ Auteur du livre « Nicomedes Gómez. L'homme et l'artiste »
 
 20
 
+![Image|right|300](/img/user/Prive/images/Pages_de_31888-4.webp)
 ## DE L'HOMME À L'ARTISTE
 
 Rarement a-t-on vu dans l'Histoire de l'Art une figure telle que celle du peintre Nicomedes Gómez. Profond humaniste, fin connaisseur de l'âme humaine et artiste profond. Il sut unir au moyen de toute une symbolique une grande philosophie ésotérique.
@@ -402,6 +404,7 @@ Grand Maître de l'Ancien et Mystique Ordre de la Rose-Croix, Grande Loge de Lan
 
 ---
 
+![Image|right|300](/img/user/Prive/images/Pages_de_31888-5.webp)
 ## ÉTUDE SOMMAIRE DE LA CONCEPTION COMPOSITIVE DE L'ŒUVRE ÉSOTÉRIQUE DE NICOMEDES GÓMEZ
 
 Dans la Grèce antique, l'art, en tant que reflet de ses Dieux, partageait en grande partie les qualités que ceux-ci possédaient : la perfection, l'équilibre. Le développement des mathématiques déboucha sur l'impérieuse nécessité de la stabilité déjà existante dans la nature, et par conséquent, tout travail artistique se devait d'avoir cet équilibre de composition spécifique pour plaire à l'œil humain, vision que l'on croyait être le reflet de celle des Dieux. Les mathématiques, en inventant le « Triangle d'Or » ou « Nombre d'Or », réduisirent les concepts complexes reflétés dans l'art au plan numérique. L'application de cela mena à l'emploi de la zone triangulaire dans la partie médiane, créant ainsi un espace destiné à être le point focal de la peinture.
