@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/prive/nicomedes-gomez-fr/","dg-note-properties":{"cssclasses":["fond-marbre"]}}
+{"dg-publish":true,"permalink":"/prive/nicomedes-gomez-fr/","dg-note-properties":{"cssclasses":"fond-marbre"}}
 ---
 
 
