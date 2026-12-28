@@ -48,4 +48,24 @@ body {
 .fond-cosmos .metadata-container {
     display: none !important;
 }
+    /* =================================================
+   STYLE 4 : Alignement des images (Obsidian)
+   ================================================= */
+img[alt*="center"] {
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+img[alt*="right"] {
+    float: right !important;
+    margin-left: 15px !important;
+    margin-bottom: 10px !important;
+}
+
+img[alt*="left"] {
+    float: left !important;
+    margin-right: 15px !important;
+    margin-bottom: 10px !important;
+}
 }
